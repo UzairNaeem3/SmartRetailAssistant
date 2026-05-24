@@ -1,0 +1,11 @@
+[theme]
+# Pin Streamlit's base theme so our CSS variables drive the look in both modes.
+base = "light"
+primaryColor = "#2563eb"
+backgroundColor = "#fafbfc"
+secondaryBackgroundColor = "#f4f6fa"
+textColor = "#1a2330"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
